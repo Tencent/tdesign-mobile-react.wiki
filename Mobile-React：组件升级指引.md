@@ -29,6 +29,7 @@ npm run test
 ⚠️：分别 fork tdesign-mobile-react、tdesign-common 和 tdesign-api 等仓库，后期有修改需要分别提交 pr。
 
 ## 开发注意点
+**请暂时避免使用develop提交PR，同名分支会无法触发 `pr-comment-ci`**
 - **API文档更新**
 >> 通过tdesign-api平台，将API内容同步到Mobile React框架，并更新到框架。API平台使用方式见仓库使用文档。
 - **组件样式文件需改用新路径，旧路径移除（以 `Progress` 组件为例）。**
