@@ -36,7 +36,7 @@ npm run test
 >> 当前 mobile vue 端的实现与小程序端有差异，切换后样式会失效，需要将组件 DOM 结构与 Mobile Vue 端保持一致
 > <img width="1129" alt="企业微信截图_e0e1b897-1a86-4863-b293-94d8c1c16b3a" src="https://github.com/user-attachments/assets/9a0f059d-933a-4c83-a3e3-102286aa6f88">
 
-- **组件 DEMO 与示例代码保持一致 && 对齐新视觉稿**
+- **组件 DEMO 与示例代码保持一致 && 对齐Mobile Vue端**
 > <img width="1916" alt="企业微信截图_0fc157b4-7bf1-484d-82c1-36c524fb13ab" src="https://github.com/user-attachments/assets/5c97a9d5-820d-446c-9202-31921153753d">
 <br/>
 
